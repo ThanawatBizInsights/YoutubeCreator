@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { BalenaEP03 } from "./BalenaEP03";
 import { BalenaEP04 } from "./ep04/BalenaEP04";
 import { IcedCoffeeHowTo } from "./drink/IcedCoffeeHowTo";
+import { MeetYourViolin } from "./violin/MeetYourViolin";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -49,6 +50,14 @@ export const RemotionRoot: React.FC = () => {
         fps={24}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="Meet-Your-Violin"
+        component={MeetYourViolin}
+        durationInFrames={1350}
+        fps={30}
+        width={1920}
+        height={1080}
       />
     </>
   );

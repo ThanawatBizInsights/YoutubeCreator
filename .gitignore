@@ -12,3 +12,5 @@ balena/cache/music/rejected/
 drink/source/
 drink/work/
 *.MOV
+# staged copies (rebuilt by violin/stage.sh)
+balena/remotion/public/violin/

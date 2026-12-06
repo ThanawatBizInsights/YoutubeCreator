@@ -14,3 +14,4 @@ drink/work/
 *.MOV
 # staged copies (rebuilt by violin/stage.sh)
 balena/remotion/public/violin/
+balena/remotion/public/iris/

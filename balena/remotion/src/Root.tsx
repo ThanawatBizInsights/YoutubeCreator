@@ -3,6 +3,7 @@ import { BalenaEP03 } from "./BalenaEP03";
 import { BalenaEP04 } from "./ep04/BalenaEP04";
 import { IcedCoffeeHowTo } from "./drink/IcedCoffeeHowTo";
 import { MeetYourViolin } from "./violin/MeetYourViolin";
+import { IrisViolinCinematic } from "./iris/IrisViolinCinematic";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -58,6 +59,14 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="Iris-Violin-Cinematic"
+        component={IrisViolinCinematic}
+        durationInFrames={789}
+        fps={30}
+        width={1080}
+        height={1920}
       />
     </>
   );

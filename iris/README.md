@@ -80,3 +80,46 @@ ffmpeg -i out/Iris_remotion.mp4 -c copy -movflags +faststart -map_metadata -1 ..
 Nobody has listened to it. These checks are measurements and frame inspection.
 
 The pianist is in the background of the wide and push-in shots, as in the original, and stands up during the final fade.
+
+---
+
+# Cut 2: `Iris-Violin-Warm-Commercial.mp4` (composition `Iris-Violin-Warm-Commercial`, `balena/remotion/src/iris/IrisWarmCommercial.tsx`)
+
+This cut uses the same source passage, prepared media, sync and grade family as cut 1, with slightly more warmth: R ×1.04, B ×0.94. The difference is the structure: three beats with **one hard cut**, timed to the phrases.
+
+## Phrase map, read from the audio
+
+- **Gaps:**
+  - The only real breath is 31.48–31.86 s (0.38 s).
+  - The other quiet gaps last 0.02–0.16 s. These are bow changes.
+- **Repeated cadence figure:** E5 → C#6 → a held F♯-minor chord with the piano. It closes phrases at 37.0–38.6 s and at 40.65–42.1 s, and closes the piece at 55.2–56.9 s.
+- **New phrase:** attacks at **42.20 s**.
+- **Last phrase:** begins at **49.72 s**, after the breath at 49.58–49.72 s.
+
+## The three beats
+
+Reel time 0 is source 31.80 s.
+
+| Reel time | Source time | Beat |
+|---|---|---|
+| 0–10.37 s | 31.80–42.17 s | **Iris and the violin.** Zoom 1.95 → 1.88 on her face, fingerboard and bow hand, through two full phrases |
+| frame 311 (10.37 s) | 42.17 s | **Hard cut** in the quiet just before the 42.20 s attack |
+| 10.37–17.92 s | 42.17–49.72 s | **The room.** Zoom 1.08–1.10: window, upright piano and the pianist |
+| 17.92–23.6 s | 49.72–55.4 s | **One gentle push-in** across the last phrase, landing on the final cadence. Zoom 1.10 → 1.55; she stays full-length |
+| 23.6–26.3 s | 55.4–58.1 s | Hold on Iris (zoom 1.55 → 1.58) as the note decays, she lifts the bow at 56.7–57.0 s, and she lowers it. The audio fades out by 57.32 s, before the talking at 57.4 s. The picture fades to black from 57.45 to 58.10 s |
+
+- **Length:** 26.3 s. The passage runs from a phrase start to the natural ending, so no trimming inside the phrase was needed.
+
+## Checks on the export
+
+- **Specs:** 1080 × 1920, 30 fps, 789 frames (26.30 s), H.264 High yuv420p, AAC LC 48 kHz stereo, −15.9 LUFS, −1.6 dBTP, fast-start.
+- **Sync:**
+  - Audio offset against the original is +0.05 ms at the start, +0.05 ms in the middle and 0.00 ms at the end.
+  - The picture uses the same frame-exact mezzanine as cut 1.
+- **The cut:** the only picture jump is at frame 311. The fades at frames 1–10 and 777–782 are the only other large changes.
+- **Phone-size watch:**
+  - Checked every 0.2 s through the opening crop, and through the push-in and hold.
+  - The bow, bow hand and fingerboard stay in frame throughout.
+  - At the lift (≈25.5 s) the whole bow is inside the frame.
+- **Last note:** it decays fully (reel 23.8–25.1 s) before the audio fade, and the picture holds a further second before going to black.
+- **Not checked:** nobody has listened to it.

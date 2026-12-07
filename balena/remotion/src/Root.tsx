@@ -5,6 +5,7 @@ import { IcedCoffeeHowTo } from "./drink/IcedCoffeeHowTo";
 import { MeetYourViolin } from "./violin/MeetYourViolin";
 import { IrisViolinCinematic } from "./iris/IrisViolinCinematic";
 import { IrisWarmCommercial } from "./iris/IrisWarmCommercial";
+import { IrisWatercolor } from "./iris/IrisWatercolor";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -73,6 +74,14 @@ export const RemotionRoot: React.FC = () => {
         id="Iris-Violin-Warm-Commercial"
         component={IrisWarmCommercial}
         durationInFrames={789}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Iris-Violin-Watercolor"
+        component={IrisWatercolor}
+        durationInFrames={810}
         fps={30}
         width={1080}
         height={1920}

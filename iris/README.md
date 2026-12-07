@@ -123,3 +123,58 @@ Reel time 0 is source 31.80 s.
   - At the lift (≈25.5 s) the whole bow is inside the frame.
 - **Last note:** it decays fully (reel 23.8–25.1 s) before the audio fade, and the picture holds a further second before going to black.
 - **Not checked:** nobody has listened to it.
+
+---
+
+# Cut 3: `Iris-Violin-Watercolor.mp4` (composition `Iris-Violin-Watercolor`, `balena/remotion/src/iris/IrisWatercolor.tsx`)
+
+Art direction comes from **Lemo Opuscar's Watercolor Brush** style (`styles/watercolor/STYLE.md`). Iris's real performance stays the main image. The style is applied only where it doesn't cover her:
+
+| Style rule | Here |
+|---|---|
+| Warm fibrous cotton paper; "paper is the white" | `paper.jpg` comes from the style's own paper recipe (`iris/watercolor/paper.py`, portrait). It sits under the footage as a faint grain at 12 % multiply. The FFmpeg curve brings the window's whites to 0.955, so they read as paper rather than pure white |
+| Brush-edge wipes, no hard cuts | The reel opens with a 0.55 s brush-edge wipe that pulls the paper off Iris. It has no cuts |
+| Transparent passes, pooled edges, dry-brush "flying white" | After the bow lifts, the edges paint in clockwise like a moving brush, in 0.7 s plus 0.4 s settle per edge: <ul><li>feathered paper</li><li>three transparent pigment passes that bleed 0–58 px over the picture</li><li>a soft, darker pooled rim</li><li>eight dashed ink bristle tracks that end early</li></ul> |
+| 3–5 hues plus ink, one accent | Blue-grey `#9fb4c4` (the window), ochre `#d8b088` (the warm wall), rose `#d99c98` (accent: her dress), ink `#5a3b26` |
+| Mist washes back to paper (chapter end) | A paper mist with a wavy edge rises from 0:25.7 to 0:26.3 and leaves the painted page, held to 0:27.0 |
+| Everything a pure function of `t`, seeded | All wash geometry is seeded value noise on the frame time, so the edit is editable and re-renders identically |
+| Annotations, subtitles, music, foley | **Left out**, as the brief asks (no text, narration or added sound) |
+
+## Timeline
+
+Reel time 0 is source 31.80 s.
+
+- **0:00–0:17.9 (source 31.8–49.7):** Iris full length in the warm room, zoom 1.25 → 1.27. Her face, hands, violin and bow are clear.
+- **0:17.9–0:23.6 (source 49.7–55.4):** **the one subtle push-in** across the last phrase, landing on the final cadence (zoom → 1.55).
+- **0:24.95 (source 56.75):** the bow leaves the string and the wash paints in. The last note has already decayed to the room floor (≈ −40 dB) by source 56.9 s.
+- **0:25.52:** the audio fade ends, just before the talking that starts at source 57.4 s.
+- **0:25.7–0:26.3 (source 57.5–58.1):** the mist rises. The pianist stands at source 58.0 s and shows for about 0.3 s before the mist covers him.
+- **0:26.3–0:27.0:** the painted page holds in silence.
+
+## FFmpeg (`iris/prepare_watercolor.sh`)
+
+- **Exposure (gentle curve):** face 0.134 → 0.167, dress 0.286 → 0.333. The window's clipped area goes from 8.3 % to 0 %.
+- **Audio cleanup:** a 50 Hz high-pass plus light `afftdn` (6 dB):
+  - The music is unchanged: every band is within 0.5 dB and the level within 0.1 dB.
+  - The hiss in the rests drops about 7 dB, from −34.9 to −42.0 dB.
+  - The last note's decay is untouched.
+- **Denoiser delay:** `afftdn` delays audio by exactly 1200 samples (25.000 ms). Measured, then removed in the prep.
+- **Loudness:** −16 LUFS, two-pass.
+
+## Remotion
+
+- **Warm grade:** R ×1.045, B ×0.935, saturation ×1.05, plus a soft-light relight on Iris and a light warm vignette.
+- **Push-in:** the single push-in also follows the measured camera drift (`drift.json`).
+- **Editable:** every value (times, zooms, wash band, palette, seed) sits in the `WC` block at the top of the file.
+
+## Checks on the export
+
+- **Specs:** 1080 × 1920, 30 fps, 810 frames (27.0 s), H.264 High yuv420p, AAC LC 48 kHz stereo, −15.9 LUFS, −1.6 dBTP, fast-start.
+- **Sync:**
+  - The audio's offset against the original is +0.05 / +0.05 / 0.00 ms at 1, 12 and 22 s. The first render was 25 ms late from the denoiser; that is now fixed in the prep.
+  - The mezzanine's first frame matches source 31.00 s at 55.1 dB PSNR, against 46.5 dB one frame off.
+- **Phone-size watch:**
+  - Face, hands, violin and bow are clear for the whole performance.
+  - The wash stays in the edge band. The bow tip at the lift and the lowered bow stay inside the picture.
+- **Last note:** −23 dB at the cadence, then −29 → −36 → −40 dB at the room floor, then the fade (−49 → −75 dB), then silence.
+- **Not checked:** nobody has listened to it.

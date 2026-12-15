@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kids,Fredoka SemiBold,70,&H00FFFFFF,&H00FFFFFF,&H001A2D5A,&H64000000,0,0,0,0,100,100,0.5,0,1,6,3,2,70,70,250,1
+Style: KidsTop,Fredoka SemiBold,70,&H00FFFFFF,&H00FFFFFF,&H001A2D5A,&H64000000,0,0,0,0,100,100,0.5,0,1,6,3,8,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.85,0:00:05.95,Kids,,0,0,0,,{\fad(120,140)}Shh! Can you hear\Nthe Christmas bells?
+Dialogue: 0,0:00:06.37,0:00:09.70,Kids,,0,0,0,,{\fad(120,140)}Something magical\Nis happening in Animal Pairs!
+Dialogue: 0,0:00:09.93,0:00:11.93,Kids,,0,0,0,,{\fad(120,140)}Momo, Iris and Nori
+Dialogue: 0,0:00:11.95,0:00:13.70,Kids,,0,0,0,,{\fad(120,140)}are dressed in their\NChristmas best,
+Dialogue: 0,0:00:13.73,0:00:16.76,Kids,,0,0,0,,{\fad(120,140)}ready for a snowy adventure\Nfilled with surprises,
+Dialogue: 0,0:00:16.81,0:00:19.20,Kids,,0,0,0,,{\fad(120,140)}giggles and adorable\Nlittle matches.
+Dialogue: 0,0:00:19.29,0:00:22.40,Kids,,0,0,0,,{\fad(120,140)}Come and discover\Nthe Christmas magic with us!
+Dialogue: 0,0:00:22.85,0:00:24.95,KidsTop,,0,0,0,,{\fad(120,140)}Available now\Non the App Store!
+Dialogue: 0,0:00:25.03,0:00:27.30,KidsTop,,0,0,0,,{\fad(120,140)}Download\NAnimal Pairs today!

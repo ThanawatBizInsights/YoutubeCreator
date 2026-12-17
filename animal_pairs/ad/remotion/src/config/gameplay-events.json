@@ -1,0 +1,560 @@
+{
+ "about": "Measured from ScreenRecording_12-13-2026 13-50-54_1.mp4 (source seconds). Card states classified 10x per second on the 4x5 board; animal names from the in-game voice clips each match plays (matched-filter against AnimalPairs/Resources/Sounds/Animals). Nothing here is invented: 10 matches + 11 misses = the 21 tries shown on the results screen. The board deal at 8.0 s is not a play and is excluded.",
+ "board": {
+  "cardCentersX": [
+   392,
+   516,
+   640,
+   764,
+   888
+  ],
+  "cardCentersY": [
+   169,
+   335,
+   501,
+   665
+  ],
+  "cardSize": [
+   106,
+   150
+  ],
+  "coords": "gameplay_30fps.mp4 pixels (1280x864, status bar cropped)"
+ },
+ "setup": {
+  "start": 2.0,
+  "startTapped": 7.6,
+  "boardShown": 8.0
+ },
+ "flips": [
+  {
+   "t": 9.7,
+   "row": 2,
+   "col": 4
+  },
+  {
+   "t": 10.0,
+   "row": 2,
+   "col": 3
+  },
+  {
+   "t": 11.9,
+   "row": 3,
+   "col": 2
+  },
+  {
+   "t": 12.2,
+   "row": 2,
+   "col": 3
+  },
+  {
+   "t": 13.6,
+   "row": 3,
+   "col": 1
+  },
+  {
+   "t": 14.5,
+   "row": 3,
+   "col": 0
+  },
+  {
+   "t": 17.1,
+   "row": 3,
+   "col": 4
+  },
+  {
+   "t": 18.3,
+   "row": 1,
+   "col": 3
+  },
+  {
+   "t": 20.0,
+   "row": 3,
+   "col": 3
+  },
+  {
+   "t": 20.6,
+   "row": 3,
+   "col": 2
+  },
+  {
+   "t": 22.4,
+   "row": 1,
+   "col": 4
+  },
+  {
+   "t": 23.3,
+   "row": 2,
+   "col": 3
+  },
+  {
+   "t": 25.1,
+   "row": 0,
+   "col": 4
+  },
+  {
+   "t": 26.2,
+   "row": 0,
+   "col": 3
+  },
+  {
+   "t": 27.9,
+   "row": 1,
+   "col": 1
+  },
+  {
+   "t": 28.8,
+   "row": 0,
+   "col": 3
+  },
+  {
+   "t": 30.2,
+   "row": 0,
+   "col": 2
+  },
+  {
+   "t": 31.4,
+   "row": 2,
+   "col": 3
+  },
+  {
+   "t": 33.2,
+   "row": 2,
+   "col": 0
+  },
+  {
+   "t": 34.2,
+   "row": 0,
+   "col": 4
+  },
+  {
+   "t": 35.3,
+   "row": 1,
+   "col": 0
+  },
+  {
+   "t": 36.5,
+   "row": 3,
+   "col": 4
+  },
+  {
+   "t": 38.2,
+   "row": 2,
+   "col": 4
+  },
+  {
+   "t": 39.2,
+   "row": 3,
+   "col": 4
+  },
+  {
+   "t": 39.9,
+   "row": 3,
+   "col": 2
+  },
+  {
+   "t": 41.0,
+   "row": 1,
+   "col": 2
+  },
+  {
+   "t": 42.6,
+   "row": 1,
+   "col": 4
+  },
+  {
+   "t": 43.7,
+   "row": 1,
+   "col": 0
+  },
+  {
+   "t": 44.6,
+   "row": 0,
+   "col": 0
+  },
+  {
+   "t": 45.6,
+   "row": 3,
+   "col": 2
+  },
+  {
+   "t": 46.6,
+   "row": 3,
+   "col": 3
+  },
+  {
+   "t": 47.6,
+   "row": 1,
+   "col": 2
+  },
+  {
+   "t": 48.5,
+   "row": 2,
+   "col": 1
+  },
+  {
+   "t": 49.4,
+   "row": 0,
+   "col": 2
+  },
+  {
+   "t": 51.0,
+   "row": 2,
+   "col": 2
+  },
+  {
+   "t": 52.1,
+   "row": 0,
+   "col": 2
+  },
+  {
+   "t": 53.7,
+   "row": 0,
+   "col": 1
+  },
+  {
+   "t": 54.8,
+   "row": 0,
+   "col": 2
+  },
+  {
+   "t": 55.8,
+   "row": 2,
+   "col": 1
+  },
+  {
+   "t": 56.5,
+   "row": 2,
+   "col": 2
+  },
+  {
+   "t": 57.2,
+   "row": 2,
+   "col": 3
+  },
+  {
+   "t": 57.8,
+   "row": 1,
+   "col": 3
+  }
+ ],
+ "misses": [
+  {
+   "t": 11.4,
+   "cards": [
+    {
+     "row": 2,
+     "col": 3
+    },
+    {
+     "row": 2,
+     "col": 4
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "cards": [
+    {
+     "row": 2,
+     "col": 3
+    },
+    {
+     "row": 3,
+     "col": 2
+    }
+   ]
+  },
+  {
+   "t": 19.7,
+   "cards": [
+    {
+     "row": 1,
+     "col": 3
+    },
+    {
+     "row": 3,
+     "col": 4
+    }
+   ]
+  },
+  {
+   "t": 21.8,
+   "cards": [
+    {
+     "row": 3,
+     "col": 3
+    },
+    {
+     "row": 3,
+     "col": 2
+    }
+   ]
+  },
+  {
+   "t": 24.7,
+   "cards": [
+    {
+     "row": 1,
+     "col": 4
+    },
+    {
+     "row": 2,
+     "col": 3
+    }
+   ]
+  },
+  {
+   "t": 27.7,
+   "cards": [
+    {
+     "row": 0,
+     "col": 3
+    },
+    {
+     "row": 0,
+     "col": 4
+    }
+   ]
+  },
+  {
+   "t": 32.8,
+   "cards": [
+    {
+     "row": 0,
+     "col": 2
+    },
+    {
+     "row": 2,
+     "col": 3
+    }
+   ]
+  },
+  {
+   "t": 37.8,
+   "cards": [
+    {
+     "row": 1,
+     "col": 0
+    },
+    {
+     "row": 3,
+     "col": 4
+    }
+   ]
+  },
+  {
+   "t": 42.2,
+   "cards": [
+    {
+     "row": 1,
+     "col": 2
+    },
+    {
+     "row": 3,
+     "col": 2
+    }
+   ]
+  },
+  {
+   "t": 50.8,
+   "cards": [
+    {
+     "row": 0,
+     "col": 2
+    },
+    {
+     "row": 2,
+     "col": 1
+    }
+   ]
+  },
+  {
+   "t": 53.6,
+   "cards": [
+    {
+     "row": 0,
+     "col": 2
+    },
+    {
+     "row": 2,
+     "col": 2
+    }
+   ]
+  }
+ ],
+ "matches": [
+  {
+   "t": 15.2,
+   "cards": [
+    {
+     "row": 3,
+     "col": 0
+    },
+    {
+     "row": 3,
+     "col": 1
+    }
+   ],
+   "animal": "nori"
+  },
+  {
+   "t": 29.5,
+   "cards": [
+    {
+     "row": 0,
+     "col": 3
+    },
+    {
+     "row": 1,
+     "col": 1
+    }
+   ],
+   "animal": "iris"
+  },
+  {
+   "t": 34.9,
+   "cards": [
+    {
+     "row": 0,
+     "col": 4
+    },
+    {
+     "row": 2,
+     "col": 0
+    }
+   ],
+   "animal": "maple"
+  },
+  {
+   "t": 39.9,
+   "cards": [
+    {
+     "row": 2,
+     "col": 4
+    },
+    {
+     "row": 3,
+     "col": 4
+    }
+   ],
+   "animal": "rusty",
+   "note": "identified visually (red panda in Santa outfit); the game played its generic match chime (39.72 s) instead of a voice clip"
+  },
+  {
+   "t": 44.4,
+   "cards": [
+    {
+     "row": 1,
+     "col": 4
+    },
+    {
+     "row": 1,
+     "col": 0
+    }
+   ],
+   "animal": "momo"
+  },
+  {
+   "t": 46.3,
+   "cards": [
+    {
+     "row": 0,
+     "col": 0
+    },
+    {
+     "row": 3,
+     "col": 2
+    }
+   ],
+   "animal": "pebble"
+  },
+  {
+   "t": 48.4,
+   "cards": [
+    {
+     "row": 1,
+     "col": 2
+    },
+    {
+     "row": 3,
+     "col": 3
+    }
+   ],
+   "animal": "sunny"
+  },
+  {
+   "t": 55.5,
+   "cards": [
+    {
+     "row": 0,
+     "col": 1
+    },
+    {
+     "row": 0,
+     "col": 2
+    }
+   ],
+   "animal": "mochi"
+  },
+  {
+   "t": 57.3,
+   "cards": [
+    {
+     "row": 2,
+     "col": 1
+    },
+    {
+     "row": 2,
+     "col": 2
+    }
+   ],
+   "animal": "sprout"
+  },
+  {
+   "t": 58.6,
+   "cards": [
+    {
+     "row": 1,
+     "col": 3
+    },
+    {
+     "row": 2,
+     "col": 3
+    }
+   ],
+   "animal": "clover"
+  }
+ ],
+ "results": {
+  "shown": 59.9,
+  "tries": 21,
+  "hints": 0,
+  "text": "Well done! Hooray! You found every pair!"
+ },
+ "home": {
+  "shown": 63.9
+ },
+ "sounds": {
+  "card_flip": "38 detected (corr 0.97)",
+  "pair_miss": [
+   10.27,
+   12.4,
+   18.56,
+   20.89,
+   23.6,
+   26.5,
+   31.68,
+   36.72,
+   41.18,
+   49.69,
+   52.4
+  ],
+  "game_start": [
+   7.81,
+   8.22
+  ],
+  "completion_jingle": 59.87,
+  "confetti": 60.31,
+  "background_music": "none (no game music loop present)"
+ }
+}

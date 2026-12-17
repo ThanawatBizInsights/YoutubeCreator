@@ -1,0 +1,752 @@
+{
+  "campaign": "Little Moments, Happy Memories",
+  "app": {
+    "name": "Animal Pairs: Match & Play",
+    "developer": "Little Snowy Owl Studio",
+    "slogan": "Made for little moments together.",
+    "appStoreUrl": "https://apps.apple.com/us/app/animal-pairs-match-play/id6838152398"
+  },
+  "theme": "christmas",
+  "themes": {
+    "christmas": {
+      "label": "Christmas",
+      "backgroundTall": "brand/christmas/xmas_bg_menu_tall.jpg",
+      "backgroundWide": "brand/christmas/xmas_bg_menu_wide.jpg",
+      "wordmark": "brand/christmas/xmas_wordmark.png",
+      "appIcon": "brand/christmas/AppIcon-Christmas.png",
+      "characterArt": "brand/christmas/home_{animal}.png",
+      "cardArt": "brand/christmas/card_{animal}.png",
+      "decor": [
+        "brand/christmas/xmas_tree.png",
+        "brand/christmas/xmas_holly_corner.png"
+      ],
+      "particles": "snow",
+      "introLine": "This Christmas, discover a little world of animal friends.",
+      "voIntro": "media/vo_1_intro.wav",
+      "palette": {
+        "ink": "#4a2c27",
+        "soft": "#6f5a7e",
+        "accent": "#b48ae6",
+        "match": "#3f9a6c",
+        "glow": "#ffd9a8",
+        "paper": "#fffaf3"
+      }
+    },
+    "evergreen": {
+      "label": "Evergreen",
+      "backgroundTall": null,
+      "backgroundWide": null,
+      "gradient": [
+        "#fdf3ea",
+        "#eee6fb",
+        "#e3f3ee"
+      ],
+      "wordmark": "brand/evergreen/brand_wordmark.png",
+      "appIcon": "brand/evergreen/AppIcon.png",
+      "characterArt": "brand/evergreen/home_{animal}.png",
+      "cardArt": "brand/evergreen/card_{animal}.png",
+      "decor": [],
+      "particles": "sparkle",
+      "introLine": "Discover a little world of animal friends.",
+      "voIntro": null,
+      "palette": {
+        "ink": "#4a2c27",
+        "soft": "#6f5a7e",
+        "accent": "#b48ae6",
+        "match": "#3f9a6c",
+        "glow": "#ffe3b8",
+        "paper": "#fffaf3"
+      }
+    }
+  },
+  "brand": {
+    "studioMark": "brand/studio/snowy-mark.webp",
+    "studioLockup": [
+      "Little",
+      "Snowy Owl"
+    ],
+    "appStoreBadge": "brand/apple/download-on-the-app-store.svg",
+    "fonts": {
+      "display": {
+        "family": "Fredoka",
+        "files": {
+          "500": "fonts/Fredoka_500Medium.ttf",
+          "600": "fonts/Fredoka_600SemiBold.ttf",
+          "700": "fonts/Fredoka_700Bold.ttf"
+        }
+      },
+      "body": {
+        "family": "Nunito",
+        "files": {
+          "600": "fonts/Nunito_600SemiBold.ttf",
+          "700": "fonts/Nunito_700Bold.ttf",
+          "800": "fonts/Nunito_800ExtraBold.ttf"
+        }
+      }
+    },
+    "introCharacters": [
+      "momo",
+      "iris",
+      "nori",
+      "mochi",
+      "sunny"
+    ],
+    "endCardCharacters": [
+      "sprout",
+      "iris",
+      "momo",
+      "nori",
+      "mochi"
+    ],
+    "allCharacters": [
+      "momo",
+      "iris",
+      "nori",
+      "sprout",
+      "mochi",
+      "sunny",
+      "maple",
+      "clover",
+      "rusty",
+      "pebble"
+    ]
+  },
+  "source": {
+    "video": "media/gameplay_30fps.mp4",
+    "audio": "media/gameplay_audio.wav",
+    "width": 1280,
+    "height": 864,
+    "note": "ScreenRecording_12-13-2026 13-50-54_1.mp4: 892x1280 stored + 90 deg rotation = 1280x892 landscape, VFR ~54.6 fps, 67.26 s. FFmpeg: rotated, iOS status bar (top 28 px) cropped, CFR 30 fps. Timestamps below are source seconds."
+  },
+  "audio": {
+    "voVolume": 1.0,
+    "musicVolume": 0.78,
+    "musicUnderVo": 0.3,
+    "duckFade": 0.35,
+    "gameVolume": 1.15,
+    "gameUnderVo": 0.55,
+    "loudnessTarget": {
+      "integratedLufs": -14,
+      "truePeakDb": -1.2
+    }
+  },
+  "transitions": {
+    "crossfade": 0.5,
+    "viewportEnter": 0.7
+  },
+  "versions": {
+    "main30": {
+      "durationSec": 30,
+      "music": "media/music_30s.wav",
+      "musicEdit": "music take B 0-22.50 s, crossfade 1.5 s, 64.90-75 s (chroma similarity 0.89, 0 dB step); natural ending lands at 29.6 s",
+      "scenes": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "from": 0,
+          "to": 4.2,
+          "headline": "Meet your new animal friends.",
+          "headlineAt": 1.3
+        },
+        {
+          "id": "setup",
+          "type": "gameplay",
+          "from": 4.0,
+          "to": 9.0,
+          "srcFrom": 3.2,
+          "headline": "Choose your challenge.",
+          "headlineAt": 4.5,
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.0,
+              "x": 640,
+              "y": 432
+            },
+            {
+              "t": 5,
+              "scale": 1.05,
+              "x": 640,
+              "y": 440
+            }
+          ]
+        },
+        {
+          "id": "flip",
+          "type": "gameplay",
+          "from": 9.0,
+          "to": 16.0,
+          "srcFrom": 9.2,
+          "headlines": [
+            {
+              "text": "Flip.",
+              "at": 9.35
+            },
+            {
+              "text": "Remember.",
+              "at": 11.25
+            },
+            {
+              "text": "Match.",
+              "at": 14.95
+            }
+          ],
+          "highlights": true,
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.0,
+              "x": 640,
+              "y": 432
+            },
+            {
+              "t": 2.2,
+              "scale": 1.07,
+              "x": 640,
+              "y": 430
+            },
+            {
+              "t": 7,
+              "scale": 1.13,
+              "x": 645,
+              "y": 426
+            }
+          ]
+        },
+        {
+          "id": "celebrate",
+          "type": "gameplay",
+          "from": 16.0,
+          "to": 21.2,
+          "srcFrom": 43.6,
+          "headline": "Little matches.\nBig smiles.",
+          "headlineAt": 16.5,
+          "highlights": true,
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.04,
+              "x": 640,
+              "y": 440
+            },
+            {
+              "t": 5.2,
+              "scale": 1.1,
+              "x": 640,
+              "y": 440
+            }
+          ]
+        },
+        {
+          "id": "results",
+          "type": "gameplay",
+          "from": 21.0,
+          "to": 23.4,
+          "srcFrom": 60.0,
+          "headlineKeep": "celebrate",
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.0,
+              "x": 640,
+              "y": 432
+            },
+            {
+              "t": 2.4,
+              "scale": 1.05,
+              "x": 640,
+              "y": 432
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "type": "endcard",
+          "from": 23.0,
+          "to": 30.0,
+          "sloganAt": 24.6,
+          "ctaAt": 27.2
+        }
+      ],
+      "voiceover": [
+        {
+          "file": "theme:voIntro",
+          "at": 0.35,
+          "text": "This Christmas, discover a little world of animal friends.",
+          "duration": 4.24
+        },
+        {
+          "file": "media/vo_2a_choose.wav",
+          "at": 4.6,
+          "text": "Choose your challenge,",
+          "duration": 1.42
+        },
+        {
+          "file": "media/vo_2b_flip.wav",
+          "at": 9.35,
+          "text": "flip a card, remember, and find its matching friend.",
+          "duration": 3.88,
+          "displayText": "Flip a card, remember, and find its matching friend."
+        },
+        {
+          "file": "media/vo_3_match.wav",
+          "at": 16.9,
+          "text": "Every little match brings another reason to smile.",
+          "duration": 3.52
+        },
+        {
+          "file": "media/vo_4_brand.wav",
+          "at": 23.45,
+          "text": "Animal Pairs. Made for little moments together.",
+          "duration": 3.68
+        },
+        {
+          "file": "media/vo_5_cta.wav",
+          "at": 27.4,
+          "text": "Download now on the App Store.",
+          "duration": 2.16
+        }
+      ]
+    },
+    "short15": {
+      "durationSec": 15,
+      "music": "media/music_15s.wav",
+      "musicEdit": "music take B 0-10.25 s, crossfade 2.0 s, 67.55-75 s; natural ending lands at 14.7 s",
+      "scenes": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "from": 0,
+          "to": 2.2,
+          "headline": "Meet your new animal friends.",
+          "headlineAt": 0.4,
+          "compact": true
+        },
+        {
+          "id": "flip",
+          "type": "gameplay",
+          "from": 2.0,
+          "to": 8.9,
+          "srcFrom": 9.3,
+          "headlines": [
+            {
+              "text": "Flip.",
+              "at": 2.15
+            },
+            {
+              "text": "Remember.",
+              "at": 4.05
+            },
+            {
+              "text": "Match.",
+              "at": 7.85
+            }
+          ],
+          "highlights": true,
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.0,
+              "x": 640,
+              "y": 432
+            },
+            {
+              "t": 6.9,
+              "scale": 1.11,
+              "x": 645,
+              "y": 426
+            }
+          ]
+        },
+        {
+          "id": "celebrate",
+          "type": "gameplay",
+          "from": 8.7,
+          "to": 11.4,
+          "srcFrom": 44.2,
+          "headline": "Little matches.\nBig smiles.",
+          "headlineAt": 8.9,
+          "highlights": true,
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.04,
+              "x": 640,
+              "y": 440
+            },
+            {
+              "t": 3.4,
+              "scale": 1.08,
+              "x": 640,
+              "y": 440
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "type": "endcard",
+          "from": 11.2,
+          "to": 15.0,
+          "sloganAt": 11.6,
+          "ctaAt": 12.3
+        }
+      ],
+      "voiceover": [
+        {
+          "file": "media/vo_2b_flip.wav",
+          "at": 2.15,
+          "text": "flip a card, remember, and find its matching friend.",
+          "displayText": "Flip a card, remember, and find its matching friend.",
+          "duration": 3.88
+        },
+        {
+          "file": "media/vo_3_match.wav",
+          "at": 8.8,
+          "text": "Every little match brings another reason to smile.",
+          "duration": 3.52
+        },
+        {
+          "file": "media/vo_5_cta.wav",
+          "at": 12.45,
+          "text": "Download now on the App Store.",
+          "duration": 2.16
+        }
+      ]
+    },
+    "demo": {
+      "durationSec": 67.1,
+      "music": "media/music_demo.wav",
+      "musicEdit": "music take B from 7.9 s to its natural end (75 s), 1.2 s fade-in",
+      "musicVolume": 0.22,
+      "scenes": [
+        {
+          "id": "play",
+          "type": "gameplay",
+          "from": 0,
+          "to": 63.6,
+          "srcFrom": 2.0,
+          "highlights": true,
+          "counters": true,
+          "camera": [
+            {
+              "t": 0,
+              "scale": 1.0,
+              "x": 640,
+              "y": 432
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "type": "endcard",
+          "from": 63.4,
+          "to": 67.1,
+          "sloganAt": 63.8,
+          "ctaAt": 64.4
+        }
+      ],
+      "chapters": [
+        {
+          "src": 2.0,
+          "title": "Let's set up!",
+          "text": "Choose a picture set, a way to play and how many cards."
+        },
+        {
+          "src": 8.0,
+          "title": "Flip two cards",
+          "text": "Turn over two cards and look for a matching pair."
+        },
+        {
+          "src": 11.3,
+          "title": "Not a pair",
+          "text": "The cards turn back over. Try to remember where they were."
+        },
+        {
+          "src": 15.1,
+          "title": "A match!",
+          "text": "Matched cards stay face up with a green tick, and the friend says hello."
+        },
+        {
+          "src": 22.5,
+          "title": "Keep remembering",
+          "text": "Every miss helps you find the next pair."
+        },
+        {
+          "src": 44.3,
+          "title": "Match after match",
+          "text": "Momo, Pebble and Sunny find their pairs."
+        },
+        {
+          "src": 49.0,
+          "title": "Final pairs",
+          "text": "Mochi, Sprout and Clover complete the board."
+        },
+        {
+          "src": 59.9,
+          "title": "Well done!",
+          "text": "Every pair found: 21 tries and no hints."
+        },
+        {
+          "src": 63.9,
+          "title": "Christmas home",
+          "text": "All ten friends, dressed for Christmas."
+        }
+      ],
+      "voiceover": [
+        {
+          "file": "media/vo_5_cta.wav",
+          "at": 64.5,
+          "text": "Download now on the App Store.",
+          "duration": 2.16
+        }
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "id": "Reel-30",
+      "version": "main30",
+      "layout": "reel",
+      "width": 1080,
+      "height": 1920,
+      "file": "animal-pairs-reel-30s.mp4"
+    },
+    {
+      "id": "Feed-30",
+      "version": "main30",
+      "layout": "feed",
+      "width": 1080,
+      "height": 1350,
+      "file": "animal-pairs-feed-30s.mp4"
+    },
+    {
+      "id": "Landscape-30",
+      "version": "main30",
+      "layout": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "file": "animal-pairs-landscape-30s.mp4"
+    },
+    {
+      "id": "Short-15",
+      "version": "short15",
+      "layout": "reel",
+      "width": 1080,
+      "height": 1920,
+      "file": "animal-pairs-short-15s.mp4"
+    },
+    {
+      "id": "Gameplay-Demo",
+      "version": "demo",
+      "layout": "demo",
+      "width": 1920,
+      "height": 1080,
+      "file": "animal-pairs-gameplay-demo.mp4"
+    }
+  ],
+  "layouts": {
+    "reel": {
+      "safe": {
+        "top": 230,
+        "bottom": 400,
+        "side": 60
+      },
+      "viewport": {
+        "x": 60,
+        "y": 610,
+        "w": 960
+      },
+      "headline": {
+        "x": 80,
+        "y": 300,
+        "w": 920,
+        "h": 250,
+        "size": 84,
+        "align": "center"
+      },
+      "captions": {
+        "x": 90,
+        "y": 1300,
+        "w": 900,
+        "size": 44
+      },
+      "intro": {
+        "wordmarkW": 820,
+        "wordmarkY": 300,
+        "charY": 930,
+        "charSize": 300,
+        "headlineY": 1150,
+        "headlineSize": 80,
+        "captionY": 1360
+      },
+      "end": {
+        "iconSize": 250,
+        "iconY": 250,
+        "titleY": 540,
+        "titleSize": 64,
+        "charY": 660,
+        "charSize": 200,
+        "sloganY": 900,
+        "sloganSize": 52,
+        "badgeY": 1010,
+        "badgeW": 380,
+        "studioY": 1180,
+        "captionY": 1360
+      }
+    },
+    "feed": {
+      "safe": {
+        "top": 60,
+        "bottom": 70,
+        "side": 50
+      },
+      "viewport": {
+        "x": 70,
+        "y": 290,
+        "w": 940
+      },
+      "headline": {
+        "x": 70,
+        "y": 70,
+        "w": 940,
+        "h": 190,
+        "size": 76,
+        "align": "center"
+      },
+      "captions": {
+        "x": 80,
+        "y": 975,
+        "w": 920,
+        "size": 38
+      },
+      "intro": {
+        "wordmarkW": 760,
+        "wordmarkY": 110,
+        "charY": 600,
+        "charSize": 260,
+        "headlineY": 800,
+        "headlineSize": 70,
+        "captionY": 1010
+      },
+      "end": {
+        "iconSize": 190,
+        "iconY": 60,
+        "titleY": 272,
+        "titleSize": 56,
+        "charY": 360,
+        "charSize": 175,
+        "sloganY": 560,
+        "sloganSize": 46,
+        "badgeY": 650,
+        "badgeW": 330,
+        "studioY": 800,
+        "captionY": 1010
+      }
+    },
+    "landscape": {
+      "safe": {
+        "top": 60,
+        "bottom": 60,
+        "side": 80
+      },
+      "viewport": {
+        "x": 90,
+        "y": 150,
+        "w": 1150
+      },
+      "headline": {
+        "x": 1300,
+        "y": 250,
+        "w": 540,
+        "h": 330,
+        "size": 74,
+        "align": "left"
+      },
+      "captions": {
+        "x": 1300,
+        "y": 640,
+        "w": 540,
+        "size": 36,
+        "align": "left"
+      },
+      "intro": {
+        "wordmarkW": 860,
+        "wordmarkY": 110,
+        "charY": 560,
+        "charSize": 290,
+        "headlineY": 770,
+        "headlineSize": 72,
+        "captionY": 930
+      },
+      "end": {
+        "iconSize": 190,
+        "iconY": 50,
+        "titleY": 262,
+        "titleSize": 60,
+        "charY": 345,
+        "charSize": 180,
+        "sloganY": 548,
+        "sloganSize": 50,
+        "badgeY": 640,
+        "badgeW": 300,
+        "studioY": 780,
+        "captionY": 930
+      }
+    },
+    "demo": {
+      "safe": {
+        "top": 40,
+        "bottom": 40,
+        "side": 40
+      },
+      "viewport": {
+        "x": 44,
+        "y": 66,
+        "w": 1400
+      },
+      "panel": {
+        "x": 1500,
+        "y": 66,
+        "w": 380
+      },
+      "headline": {
+        "x": 1500,
+        "y": 330,
+        "w": 380,
+        "h": 300,
+        "size": 46,
+        "align": "left"
+      },
+      "captions": {
+        "x": 1500,
+        "y": 700,
+        "w": 380,
+        "size": 30,
+        "align": "left"
+      },
+      "intro": {
+        "wordmarkW": 860,
+        "wordmarkY": 110,
+        "charY": 560,
+        "charSize": 290,
+        "headlineY": 770,
+        "headlineSize": 72,
+        "captionY": 930
+      },
+      "end": {
+        "iconSize": 190,
+        "iconY": 50,
+        "titleY": 262,
+        "titleSize": 60,
+        "charY": 345,
+        "charSize": 180,
+        "sloganY": 548,
+        "sloganSize": 50,
+        "badgeY": 640,
+        "badgeW": 300,
+        "studioY": 780,
+        "captionY": 930
+      }
+    }
+  }
+}

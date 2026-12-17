@@ -15,3 +15,12 @@ drink/work/
 # staged copies (rebuilt by violin/stage.sh)
 balena/remotion/public/violin/
 balena/remotion/public/iris/
+# Animal Pairs ad: reproducible assets and media (see animal_pairs/ad/README.md)
+animal_pairs/ad/remotion/public/brand/
+animal_pairs/ad/remotion/public/media/
+animal_pairs/ad/assets/approved/
+animal_pairs/ad/assets/audio/*.wav
+exports/**/_raw/
+
+# Animal Pairs ad: Remotion deps/cache
+animal_pairs/ad/remotion/node_modules/

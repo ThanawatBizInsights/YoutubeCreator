@@ -1,0 +1,97 @@
+{
+  "_doc": "Balena cold-brew science reel. 't' = seconds on the output timeline. 'src' = seconds of the ORIGINAL 24 fps clip (real time); the staged masters are 0.25x motion-interpolated (master time = 4 x src), so playbackRate = 4 x (src span / t span). 'file' = seconds inside a narration take. Shared by ColdBrewScience.tsx and balena/coldbrew-science/export_srt.py.",
+  "fps": 30,
+  "durationSec": 35.4,
+  "masterSlowdown": 4,
+  "media": {
+    "p1": "coldbrew-science/p1_x025.mp4",
+    "p2": "coldbrew-science/p2_x025.mp4",
+    "thumbOpen": "coldbrew-science/thumb_open.webp",
+    "thumbEnd": "coldbrew-science/thumb_end.webp",
+    "vo": {
+      "open": "coldbrew-science/vo_open.mp3",
+      "p1": "coldbrew-science/vo_part1.mp3",
+      "p2": "coldbrew-science/vo_part2.mp3",
+      "slow": "coldbrew-science/vo_slowing.mp3",
+      "end": "coldbrew-science/vo_ending.mp3"
+    },
+    "music": "coldbrew-science/music.mp3"
+  },
+  "thumbs": {
+    "open": { "t": [0, 2.75], "note": "full screen through the whole opening question (speech 0.35-2.20)" },
+    "end": { "t": [30.25, 35.4], "fadeIn": [30.25, 30.55], "note": "full screen for the CTA, held 1.1 s after the last word (34.30)" }
+  },
+  "shots": [
+    { "name": "P1 · jar zoom to one fragment in water", "clip": "p1", "t": [2.45, 4.95], "src": [0.7, 2.3], "fadeIn": [2.45, 2.75] },
+    { "name": "P1 · water flows into the pores (wetting)", "clip": "p1", "t": [4.95, 7.3], "src": [2.3, 4.0] },
+    { "name": "P1 · pores filled with water", "clip": "p1", "t": [7.3, 8.4], "src": [4.0, 5.0] },
+    { "name": "P1 · dots appear in the pore water (dissolution), start to leave", "clip": "p1", "t": [8.4, 12.17], "src": [5.0, 6.9] },
+    { "name": "P2 · state-matched join: dots dispersing outward (diffusion)", "clip": "p2", "t": [12.0, 14.45], "src": [1.18, 2.5], "fadeIn": [12.0, 12.17] },
+    { "name": "P2 · brown cloud spreads, surrounding liquid concentrating", "clip": "p2", "t": [14.45, 18.9], "src": [2.5, 3.57], "zoom": [1.0, 1.05], "origin": "50% 50%" },
+    { "name": "P2 · detail view: surrounding liquid keeps concentrating", "clip": "p2", "t": [18.9, 26.0], "src": [3.57, 5.27], "zoom": [1.4, 1.46], "origin": "22% 78%" },
+    { "name": "P2 · amber liquid, dots still moving", "clip": "p2", "t": [26.0, 29.45], "src": [5.27, 6.1], "zoom": [1.0, 1.03], "origin": "50% 45%" },
+    { "name": "P2 · pull back begins", "clip": "p2", "t": [29.45, 29.95], "src": [6.1, 6.3] },
+    { "name": "P2 · pull back to the jar of cold brew", "clip": "p2", "t": [29.95, 30.65], "src": [6.3, 7.0] }
+  ],
+  "labels": [
+    { "text": "การละลาย", "t": [8.6, 10.9] },
+    { "text": "การแพร่", "t": [13.1, 15.2] },
+    { "text": "ความต่างของความเข้มข้นลดลง", "t": [23.5, 25.95] }
+  ],
+  "voice": {
+    "voice_id": "oxn407sNi5lBxdmvWSld",
+    "voice_name": "Thanawat (professional clone)",
+    "model_id": "eleven_v4",
+    "settings": "model defaults; delivery set with audio tags only",
+    "takes": {
+      "open": { "file": "open_b.mp3", "generation_id": "kS4flYJCZ2U77sbxREVi", "prompt": "[curious] น้ำเย็นสกัดกาแฟได้ยังไง?" },
+      "p1": { "file": "p1_b.mp3", "generation_id": "KRB5K9JmtbrOoUIRb51J", "prompt": "[warmly] น้ำทำหน้าที่เป็นตัวทำละลาย ซึมเข้าสู่รูพรุนของกาแฟบด แล้วละลายสารอย่างคาเฟอีนและสารให้รสชาติ" },
+      "p2": { "file": "p2_a.mp3", "generation_id": "0U3QQHovXcQZpZ9nhCCy", "prompt": "[warmly] สารที่ละลายแล้วจะแพร่ออก ตามความต่างของความเข้มข้น อุณหภูมิต่ำทำให้การสกัดช้าลง จึงต้องใช้เวลาหลายชั่วโมง" },
+      "slow": { "file": "slow_a.mp3", "generation_id": "ZaJo7SwBY8Yn2ZvKcapC", "prompt": "[warmly] เมื่อสารสะสมในน้ำมากขึ้น ความต่างนี้ลดลง การสกัดสุทธิจึงค่อย ๆ ช้าลง แต่โมเลกุลยังเคลื่อนที่อยู่ครับ" },
+      "end": { "file": "end_a.mp3", "generation_id": "32CrFtGYeS72tF5q5uAT", "prompt": "[warmly] เลือกกาแฟที่ชอบได้ที่ลิงก์หน้าโปรไฟล์ แล้วติดตามกันต่อนะครับ" }
+    }
+  },
+  "voSegments": [
+    { "id": "open", "take": "open", "file": [0.0, 2.24], "onset": 0.13, "t": 0.35, "cue": "opening thumbnail" },
+    { "id": "p1a", "take": "p1", "file": [0.0, 2.08], "onset": 0.03, "t": 2.95, "cue": "fragment in water" },
+    { "id": "p1b", "take": "p1", "file": [2.08, 4.33], "onset": 2.15, "t": 5.15, "cue": "water ribbons enter the pores (P1 2.3 s)" },
+    { "id": "p1c", "take": "p1", "file": [4.33, 7.84], "onset": 4.46, "t": 8.2, "cue": "'ละลายสาร' as dots appear in pore water (P1 5.0 s)" },
+    { "id": "p2a", "take": "p2", "file": [0.0, 2.05], "onset": 0.2, "t": 12.15, "cue": "'แพร่ออก' while dots disperse" },
+    { "id": "p2b", "take": "p2", "file": [2.05, 4.18], "onset": 2.18, "t": 14.15, "cue": "cloud spreading = concentration gradient" },
+    { "id": "p2c", "take": "p2", "file": [4.18, 7.1], "onset": 4.45, "t": 16.25, "cue": "" },
+    { "id": "p2d", "take": "p2", "file": [7.1, 9.28], "onset": 7.26, "t": 19.05, "cue": "" },
+    { "id": "s1", "take": "slow", "file": [0.0, 2.1], "onset": 0.06, "t": 21.4, "cue": "detail view of concentrating liquid" },
+    { "id": "s2", "take": "slow", "file": [2.1, 3.62], "onset": 2.23, "t": 23.6, "cue": "'ความต่างนี้ลดลง' + label" },
+    { "id": "s3", "take": "slow", "file": [3.62, 6.16], "onset": 3.78, "t": 25.1, "cue": "" },
+    { "id": "s4", "take": "slow", "file": [6.16, 8.4], "onset": 6.37, "t": 27.6, "cue": "'โมเลกุลยังเคลื่อนที่' over dots still moving" },
+    { "id": "e1", "take": "end", "file": [0.0, 2.66], "onset": 0.04, "t": 30.35, "cue": "ending thumbnail" },
+    { "id": "e2", "take": "end", "file": [2.66, 4.32], "onset": 2.81, "t": 33.12, "cue": "" }
+  ],
+  "subtitles": [
+    { "seg": "open", "file": [0.13, 1.98], "text": "น้ำเย็นสกัดกาแฟได้ยังไง?", "burn": false, "why": "printed on the opening thumbnail" },
+    { "seg": "p1a", "file": [0.03, 2.01], "text": "น้ำทำหน้าที่เป็นตัวทำละลาย" },
+    { "seg": "p1b", "file": [2.15, 4.2], "text": "ซึมเข้าสู่รูพรุนของกาแฟบด" },
+    { "seg": "p1c", "file": [4.46, 6.2], "text": "แล้วละลายสารอย่างคาเฟอีน" },
+    { "seg": "p1c", "file": [6.3, 7.48], "text": "และสารให้รสชาติ" },
+    { "seg": "p2a", "file": [0.2, 1.92], "text": "สารที่ละลายแล้วจะแพร่ออก" },
+    { "seg": "p2b", "file": [2.18, 3.92], "text": "ตามความต่างของความเข้มข้น" },
+    { "seg": "p2c", "file": [4.45, 6.95], "text": "อุณหภูมิต่ำทำให้การสกัดช้าลง" },
+    { "seg": "p2d", "file": [7.26, 8.98], "text": "จึงต้องใช้เวลาหลายชั่วโมง" },
+    { "seg": "s1", "file": [0.06, 1.96], "text": "เมื่อสารสะสมในน้ำมากขึ้น" },
+    { "seg": "s2", "file": [2.23, 3.46], "text": "ความต่างนี้ลดลง" },
+    { "seg": "s3", "file": [3.78, 5.96], "text": "การสกัดสุทธิจึงค่อย ๆ ช้าลง" },
+    { "seg": "s4", "file": [6.37, 8.04], "text": "แต่โมเลกุลยังเคลื่อนที่อยู่ครับ" },
+    { "seg": "e1", "file": [0.04, 2.51], "text": "เลือกกาแฟที่ชอบ\nได้ที่ลิงก์หน้าโปรไฟล์", "burn": false, "why": "printed on the ending thumbnail" },
+    { "seg": "e2", "file": [2.81, 3.99], "text": "แล้วติดตามกันต่อนะครับ", "burn": false, "why": "ending thumbnail on screen" }
+  ],
+  "subtitleTiming": { "lead": 0.08, "tail": 0.35, "gap": 0.04, "lastTail": 0.8 },
+  "mix": {
+    "voGain": 1.0,
+    "musicStartAt": 24.4,
+    "musicGain": 0.22,
+    "musicUnderVo": 0.09,
+    "duckRamp": 0.2,
+    "musicFadeIn": 0.8,
+    "musicFadeOut": [34.0, 35.4]
+  }
+}

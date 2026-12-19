@@ -8,6 +8,7 @@ import { IrisWarmCommercial } from "./iris/IrisWarmCommercial";
 import { IrisWatercolor } from "./iris/IrisWatercolor";
 import { CoconutColdBrewTH } from "./coconut/CoconutColdBrewTH";
 import { AD_FRAMES, CoconutColdBrewAd } from "./coconut-ad/CoconutColdBrewAd";
+import { ColdBrewScience, SCIENCE_FRAMES } from "./coldbrew-science/ColdBrewScience";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -109,6 +110,24 @@ export const RemotionRoot: React.FC = () => {
         id="Balena-Coconut-Ad-TH-Clean"
         component={CoconutColdBrewAd}
         durationInFrames={AD_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ subtitles: false }}
+      />
+      <Composition
+        id="Balena-ColdBrew-Science-TH-Subtitled"
+        component={ColdBrewScience}
+        durationInFrames={SCIENCE_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ subtitles: true }}
+      />
+      <Composition
+        id="Balena-ColdBrew-Science-TH-Clean"
+        component={ColdBrewScience}
+        durationInFrames={SCIENCE_FRAMES}
         fps={30}
         width={1080}
         height={1920}

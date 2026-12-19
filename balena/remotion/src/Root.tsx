@@ -7,6 +7,7 @@ import { IrisViolinCinematic } from "./iris/IrisViolinCinematic";
 import { IrisWarmCommercial } from "./iris/IrisWarmCommercial";
 import { IrisWatercolor } from "./iris/IrisWatercolor";
 import { CoconutColdBrewTH } from "./coconut/CoconutColdBrewTH";
+import { AD_FRAMES, CoconutColdBrewAd } from "./coconut-ad/CoconutColdBrewAd";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -94,6 +95,24 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="Balena-Coconut-Ad-TH-Subtitled"
+        component={CoconutColdBrewAd}
+        durationInFrames={AD_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ subtitles: true }}
+      />
+      <Composition
+        id="Balena-Coconut-Ad-TH-Clean"
+        component={CoconutColdBrewAd}
+        durationInFrames={AD_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ subtitles: false }}
       />
     </>
   );

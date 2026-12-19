@@ -409,5 +409,21 @@
   "episode": "EP04",
   "name": "balena_series_music_master",
   "chosen_from": "4 takes; take 2: steadiest middle (±1.3 dB), natural resolving fade; take 3 did not resolve; no vocals detected by Whisper in any take"
+ },
+ "3f61517080575942570e": {
+  "kind": "voice",
+  "file": "cache/voice/3f61517080575942570e.mp3",
+  "text": "[warmly] เปลี่ยนบ้านให้เป็นคาเฟ่ ด้วยโคลด์บรูว์มะพร้าว! [short pause] ใส่น้ำแข็ง [short pause] เติมน้ำมะพร้าว [short pause] ตามด้วยบาเลนาโคลด์บรูว์ [short pause] คนเบา ๆ ก็ได้กาแฟหอม ๆ สดชื่น [short pause] ทำง่ายที่บ้าน สั่งได้ที่ลิงก์หน้าโปรไฟล์ครับ",
+  "voice_id": "oxn407sNi5lBxdmvWSld",
+  "model_id": "eleven_v4",
+  "settings": {},
+  "provider": "elevenlabs",
+  "generation_id": "mLdUDiFunVxiTcdvOkXt",
+  "flow_id": "uOaUCJoVeEcy8Q8uAlM5",
+  "credits": 125,
+  "created": "2026-12-19",
+  "chosen_from": "2 takes (zHHwy3jsamZk42V5AXVz, mLdUDiFunVxiTcdvOkXt)",
+  "voice_name": "Thanawat (professional clone)",
+  "qc": "Whisper large-v3: take b hears มะพร้าว correctly; take a heard มะคร้าว twice. Used in Balena-Coconut-Ad-TH."
  }
 }

@@ -1,0 +1,58 @@
+{
+  "_doc": "Balena Coconut Cold Brew ad. All 't' values are seconds on the output timeline; 'file' values are seconds inside the source file. Shared by CoconutColdBrewAd.tsx and balena/coconut/ad/export_srt.py.",
+  "fps": 30,
+  "durationSec": 22.4,
+  "media": {
+    "clipA": "coconut-ad/clip_a.mp4",
+    "clipB": "coconut-ad/clip_b.mp4",
+    "fxA": "coconut-ad/fx_a.wav",
+    "fxB": "coconut-ad/fx_b.wav",
+    "thumb": "coconut-ad/thumb.webp",
+    "vo": "coconut-ad/vo_thanawat.mp3",
+    "music": "coconut-ad/music.mp3"
+  },
+  "shots": {
+    "preview": { "t": [0, 3.9], "push": [1.0, 1.035], "note": "finished-drink preview: supplied thumbnail, full screen" },
+    "clipA": { "t": [3.9, 11.4], "srcFrom": 0.0, "note": "ice drop (cubes land 1.17 s) then coconut-water pour (2.4-7.4 s); ends on a clean glass" },
+    "clipB": { "t": [11.4, 19.3], "srcFrom": 0.1, "note": "match cut on the clean glass; cold brew pour (0.4-3.5 s), stir (3.8-5.6 s), settled drink" },
+    "endThumb": { "t": [18.3, 22.4], "dissolve": [18.3, 18.8], "note": "finished drink + product: supplied thumbnail, full screen, held to the end" }
+  },
+  "voice": {
+    "voice_id": "oxn407sNi5lBxdmvWSld",
+    "voice_name": "Thanawat (professional clone)",
+    "model_id": "eleven_v4",
+    "generation_id": "mLdUDiFunVxiTcdvOkXt",
+    "prompt": "[warmly] เปลี่ยนบ้านให้เป็นคาเฟ่ ด้วยโคลด์บรูว์มะพร้าว! [short pause] ใส่น้ำแข็ง [short pause] เติมน้ำมะพร้าว [short pause] ตามด้วยบาเลนาโคลด์บรูว์ [short pause] คนเบา ๆ ก็ได้กาแฟหอม ๆ สดชื่น [short pause] ทำง่ายที่บ้าน สั่งได้ที่ลิงก์หน้าโปรไฟล์ครับ"
+  },
+  "voSegments": [
+    { "id": "hook",     "file": [0.0, 3.33],    "onset": 0.137,  "t": 0.30,  "cue": "finished-drink preview" },
+    { "id": "ice",      "file": [3.33, 4.79],   "onset": 3.609,  "t": 4.35,  "cue": "tongs release the ice (A 0.5 s)" },
+    { "id": "coconut",  "file": [4.79, 6.35],   "onset": 5.079,  "t": 6.65,  "cue": "coconut-water pitcher tilts, stream starts (A 2.75 s)" },
+    { "id": "coldbrew", "file": [6.35, 8.32],   "onset": 6.517,  "t": 12.0,  "cue": "cold brew pitcher over the glass (B 0.7 s), pour from B 1.4 s" },
+    { "id": "stir",     "file": [8.32, 11.53],  "onset": 8.514,  "t": 15.2,  "cue": "spoon enters (B 3.83 s)" },
+    { "id": "cta",      "file": [11.53, 14.524],"onset": 11.685, "t": 18.75, "cue": "finished drink + product (end thumbnail)" }
+  ],
+  "subtitles": [
+    { "seg": "hook",     "file": [0.137, 1.44],   "text": "เปลี่ยนบ้านให้เป็นคาเฟ่" },
+    { "seg": "hook",     "file": [1.68, 3.06],    "text": "ด้วยโคลด์บรูว์มะพร้าว!" },
+    { "seg": "ice",      "file": [3.609, 4.50],   "text": "ใส่น้ำแข็ง" },
+    { "seg": "coconut",  "file": [5.079, 6.18],   "text": "เติมน้ำมะพร้าว" },
+    { "seg": "coldbrew", "file": [6.517, 8.13],   "text": "ตามด้วยบาเลนาโคลด์บรูว์" },
+    { "seg": "stir",     "file": [8.514, 9.28],   "text": "คนเบา ๆ" },
+    { "seg": "stir",     "file": [9.44, 11.386],  "text": "ก็ได้กาแฟหอม ๆ สดชื่น" },
+    { "seg": "cta",      "file": [11.685, 12.88], "text": "ทำง่ายที่บ้าน" },
+    { "seg": "cta",      "file": [12.92, 14.33],  "text": "สั่งได้ที่ลิงก์หน้าโปรไฟล์ครับ" }
+  ],
+  "subtitleTiming": { "lead": 0.08, "tail": 0.35, "gap": 0.04, "lastTail": 0.8 },
+  "mix": {
+    "voGain": 1.0,
+    "fxGain": 0.75,
+    "fxUnderVo": 0.55,
+    "musicStartAt": 37.4,
+    "musicGain": 0.22,
+    "musicUnderVo": 0.09,
+    "duckRamp": 0.2,
+    "musicFadeIn": 0.8,
+    "fxFadeOutB": [18.3, 18.8]
+  }
+}
